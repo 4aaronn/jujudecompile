@@ -1,7 +1,4 @@
-if not is_from_loader then
-    warn("Use the loadstring, do not run this directly");
-    return;
-end;
+
 return ({
     UY = function(o, n, e, O, F)
         if e[1][12] == O then
